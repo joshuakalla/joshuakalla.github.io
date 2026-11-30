@@ -7,6 +7,8 @@ author_profile: true
 
 ## Working Papers
 
+"Eight weeks of stealth AI persuasion has little effect on political views: A field experiment" (with Yamil R. Velez and Julian Nikolovski). [Paper](https://arxiv.org/pdf/2611.36730)
+
 "Benchmarking Political Persuasion Risks Across Frontier Large Language Models" (with Zhongren Chen and Quan Le). [Paper](https://arxiv.org/abs/2603.09884)
 
 "Should Moving to the Middle Win Candidates Votes? It Depends Where Voters Are" (with David Broockman). [Paper](https://osf.io/preprints/socarxiv/bvjtd)
