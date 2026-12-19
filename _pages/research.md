@@ -5,9 +5,13 @@ permalink: /research/
 author_profile: true
 ---
 
+## Books
+
+*Sell What Voters Want* (with David Broockman). Princeton University Press (Forthcoming September 2027).
+
 ## Working Papers
 
-"Eight weeks of stealth AI persuasion has little effect on political views: A field experiment" (with Yamil R. Velez and Julian Nikolovski). [Paper](https://arxiv.org/pdf/2611.36730)
+"Eight Weeks of Stealth AI Persuasion Has Little Effect on Political Views: A Field Experiment" (with Yamil R. Velez and Julian Nikolovski). [Paper](https://arxiv.org/abs/2611.36730)
 
 "Benchmarking Political Persuasion Risks Across Frontier Large Language Models" (with Zhongren Chen and Quan Le). [Paper](https://arxiv.org/abs/2603.09884)
 
@@ -17,11 +21,11 @@ author_profile: true
 
 ## Journal Articles
 
-"The Symbolic Politics of Housing" (with David Broockman and Christopher Elmendorf). *American Political Science Review* (Forthcoming). [Paper](https://doi.org/10.1017/S0003055426102019) \| [Replication Data](https://doi.org/10.7910/DVN/WARHEN)
+"The Symbolic Politics of Housing" (with David Broockman and Christopher Elmendorf). *American Political Science Review* (2026), FirstView. [Paper](https://doi.org/10.1017/S0003055426102019) \| [Replication Data](https://doi.org/10.7910/DVN/WARHEN)
 
-"How Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development" (with David Broockman and Christopher Elmendorf). *American Political Science Review* (Forthcoming). [Paper](https://doi.org/10.1017/S0003055426102226) \| [Replication Data](https://doi.org/10.7910/DVN/YSFR1S)
+"How Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development" (with David Broockman and Christopher Elmendorf). *American Political Science Review* (2026), FirstView. [Paper](https://doi.org/10.1017/S0003055426102226) \| [Replication Data](https://doi.org/10.7910/DVN/YSFR1S)
 
-"Issues, Endorsements, and Vote Choice: A Panel Study of Congressional Primary and General Elections" (with Jacqueline Colao, David Broockman, and Gregory Huber). *American Journal of Political Science* (Forthcoming). [Paper](http://doi.org/10.1111/ajps.70094) \| [Replication Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TCEZEQ)
+"Issues, Endorsements, and Vote Choice: A Panel Study of Congressional Primary and General Elections" (with Jacqueline Colao, David Broockman, and Gregory Huber). *American Journal of Political Science* (2026), Early View. [Paper](https://doi.org/10.1111/ajps.70094) \| [Replication Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TCEZEQ)
 
 "A Framework to Assess the Persuasion Risks Large Language Model Chatbots Pose to Democratic Societies" (with Zhongren Chen, Quan Le, Shinpei Nakamura-Sakai, Jasjeet Sekhon, and Ruixiao Wang). *Journal of Experimental Political Science* (2026). [Paper](https://www.cambridge.org/core/journals/journal-of-experimental-political-science/article/framework-to-assess-the-persuasion-risks-large-language-model-chatbots-pose-to-democratic-societies/AB0627A88FEBF023094B8A373F64ECA2) \| [Replication Data](https://doi.org/10.7910/DVN/TGKINF)
 

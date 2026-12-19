@@ -7,7 +7,7 @@ There are two ways to make changes:
 - **On GitHub.com** (easiest): Go to https://github.com/joshuakalla/joshuakalla.github.io, navigate to the file, click the pencil icon to edit, then click "Commit changes"
 - **On your computer**: Edit the file in this folder, then run these commands in Terminal:
   ```
-  cd ~/Desktop/Website-new
+  cd ~/Desktop/joshuakalla.github.io
   git add -A
   git commit -m "describe your change"
   git push
@@ -36,7 +36,7 @@ Just leave out `[Paper](URL)` or `[Replication Data](URL)` if you don't have one
 3. Replace the file at `files/Kalla_CV.pdf` in this folder
 4. Push to GitHub:
    ```
-   cd ~/Desktop/Website-new
+   cd ~/Desktop/joshuakalla.github.io
    git add files/Kalla_CV.pdf
    git commit -m "Update CV"
    git push
