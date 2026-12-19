@@ -71,7 +71,7 @@ author_profile: true
 
 "Are You My Mentor? A Field Experiment on Gender, Ethnicity, and Political Self-Starters" (with Frances Rosenbluth and Dawn Teele). *Journal of Politics* (2018) 80(1): 337-341. [Paper](https://doi.org/10.1086/693984) \| [Replication Data](https://doi.org/10.7910/DVN/URHLUO)
 
-"The Design of Field Experiments With Survey Outcomes: A Framework for Selecting More Efficient, Robust, and Ethical Designs" (with David Broockman and Jasjeet Sekhon). *Political Analysis* (2017) 25(4): 435-464. Reprinted in *Advances in Experimental Political Science* (Cambridge University Press, 2021). [Paper](https://doi.org/10.1017/pan.2017.27) \| [Replication Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/EEP5MT)
+"The Design of Field Experiments With Survey Outcomes: A Framework for Selecting More Efficient, Robust, and Ethical Designs" (with David Broockman and Jasjeet Sekhon). *Political Analysis* (2017) 25(4): 435-464. Adapted as "Field Experiments with Survey Outcomes" in *Advances in Experimental Political Science* (Cambridge University Press, 2021). [Paper](https://doi.org/10.1017/pan.2017.27) \| [Replication Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/EEP5MT)
 
 "Durably Reducing Transphobia: A Field Experiment on Door-to-Door Canvassing" (with David Broockman). *Science* (2016) 352(6282): 220-224. Winner of the Cialdini Prize from the Society for Personality and Social Psychology. [Paper](https://doi.org/10.1126/science.aad9713) \| [Replication Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/WKR39N)
 

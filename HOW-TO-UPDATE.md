@@ -22,7 +22,7 @@ There are two ways to make changes:
 3. Follow this format:
 
 ```
-Kalla, Joshua and Coauthor Name. "Paper Title." *Journal Name* (Year). [Paper](URL) | [Replication Data](URL)
+"Paper Title" (with Coauthor Name). *Journal Name* (Year) Volume(Issue): Pages. [Paper](URL) \| [Replication Data](URL)
 ```
 
 Just leave out `[Paper](URL)` or `[Replication Data](URL)` if you don't have one of those links yet.
