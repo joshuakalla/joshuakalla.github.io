@@ -5,6 +5,8 @@ permalink: /research/
 author_profile: true
 ---
 
+I had AI audit my published journal articles for errors. [Read what it found](https://joshuakalla.com/audits/).
+
 ## Books
 
 *Sell What Voters Want* (with David Broockman). Princeton University Press (Forthcoming September 2027).

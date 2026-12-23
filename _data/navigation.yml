@@ -2,6 +2,9 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Audits"
+    url: /audits/
+
   - title: "CV"
     url: /files/Kalla_CV.pdf
     target: _blank
