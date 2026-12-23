@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Methods: AI audits of Joshua Kalla&#x27;s research</title>
+<meta name="description" content="How AI audited Joshua Kalla&#x27;s 29 published papers: the procedure, the severity ratings, the terms used, the second AI system&#x27;s cross-check, and the limits. AI output can be wrong.">
+<link rel="canonical" href="https://joshuakalla.com/audits/methods/">
+<meta property="og:title" content="Methods: AI audits of Joshua Kalla&#x27;s research">
+<meta property="og:description" content="How AI audited Joshua Kalla&#x27;s 29 published papers: the procedure, the severity ratings, the terms used, the second AI system&#x27;s cross-check, and the limits. AI output can be wrong.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshuakalla.com/audits/methods/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/audits/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Methods: AI audits of Joshua Kalla's research", "description": "How AI audited Joshua Kalla's 29 published papers: the procedure, the severity ratings, the terms used, the second AI system's cross-check, and the limits. AI output can be wrong.", "url": "https://joshuakalla.com/audits/methods/", "inLanguage": "en", "publisher": {"@type": "Person", "name": "Joshua Kalla", "url": "https://joshuakalla.com/"}}</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+const GA_ON = /(^|\.)joshuakalla\.com$/.test(location.hostname);
+gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+gtag('consent', 'default', { analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+gtag('js', new Date());
+gtag('config', 'G-DR550D78C6', { allow_google_signals: false, allow_ad_personalization_signals: false });
+if (GA_ON) { const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DR550D78C6'; document.head.appendChild(s); }
+</script>
+</head><body>
+<div class="aibar" role="note"><div class="in"><b>AI-generated</b><span>This site is predominantly written by AI. The audits, their findings and ratings, and nearly all text here were produced by two AI systems, Anthropic's Claude and OpenAI's Codex, run by Joshua Kalla on his own papers. AI output can be wrong. <a href="/audits/about/">How it was made</a></span></div></div>
+<div class="wrap">
+  <nav class="top" aria-label="Site"><a class="brand" href="/audits/">AI Audits of Joshua Kalla's Research</a></nav>
+  <main>
+  <p class="note">This is a plain copy of one page of the audit site. <a href="/audits/#methods">See it on the main site</a>, with all 29 papers.</p>
+<div class="view stack" style="gap:24px">
+    <header class="stack" style="gap:10px"><h1>Methods</h1>
+      <p class="muted">How the papers were chosen, how each audit ran and rated errors, what it cannot tell you, how this site's summaries were coded, and how a second AI system checked the work. Every step was carried out by AI agents. The author ran the procedure, answered its setup questions and approved changes to it.</p></header>
+
+    <section class="section prose">
+      <h2>Which papers</h2>
+      <p>The audit covers the 29 published articles listed under "Journal Articles" on joshuakalla.com/research, from 2015 to 2026. Each audit used the journal's typeset version, its official supplement, and the replication archive (Harvard or Yale Dataverse, or OSF). Where a pre-registration exists and could be obtained, the audit checked against it, taken from its registry or, when the registry was unreachable, from the copy in the archive or supplement. Where a paper's pre-registrations were checked later, or a finding rests on non-public material, its page says so.</p>
+    </section>
+
+    <section class="section prose">
+      <h2>How each audit ran</h2>
+      <p>Each audit was a pipeline of separate AI agents, each starting fresh with only the files its role needed:</p>
+      <ol>
+        <li><b>Setup.</b> The paper, supplement and archive were downloaded and checked, and the code was test-run. Where the archive builds its own supplement, the journal's supplement was compared with it number by number, by script.</li>
+        <li><b>Reading and reproduction.</b> Six readers (eight in the 2018 minimal-effects audit) worked independently: two full reads in different orders, and specialists in numbers, design and claims, code against text, and pre-registration and citations. One or two reproducers re-ran the replication code as written, compared the printed values with what the code produced, by script, and listed the values they could not compare.</li>
+        <li><b>Merging.</b> One agent combined everything raised into a list of candidate errors, each restated as a neutral, testable question.</li>
+        <li><b>Validation.</b> Each candidate, except documentation-only defects and some minor items raised late in an audit (44 items across all audits), went to a validator that had not raised it; those 44 are not counted as errors. The validator established the facts from the paper, data and code without being told who raised the candidate or why. Candidates that could undermine a headline claim or the main design went to two independent validators, and to a third if they disagreed.</li>
+        <li><b>Rating.</b> Raters saw only the validators' fact sheets. A first rater rated every confirmed item. A second, blind to the first, re-rated every item rated Moderate or above, every item whose rating could change, every item returned for more checking, every item that went to two validators, and a random 15% of the rest (all items in the pilot). A third settled disagreements, seeing both ratings without knowing which rater gave which.</li>
+        <li><b>What did not survive.</b> Of the 2,570 candidates raised across the audits, validators found 138 were not errors and could not settle 39 from the materials; neither group is counted, and neither are the 44 not validated. The rest became the counted errors and clarity notes (related items grouped and counted once) or were set aside as outside the audit's scope, such as defects in a codebook.</li>
+        <li><b>Report.</b> A writer drafted the report from these files, and a separate checker verified every quote, number and location in it against the sources.</li>
+      </ol>
+      <p>Rules applied throughout: no agent read outside commentary, critiques or replications of the paper; reproduction ran the code as written and never tuned it to match a printed number; the agent that raised a candidate never validated it; every finding and every dismissal rested on evidence someone can re-run; and a claim that held only in part was reported only in that part.</p>
+      <p>Models: Claude Opus 5.5 for every role except the validation of minor items, which ran on Claude Sonnet 5.5. All audit agents came from one model family, so the second reader and second validators were not independent of the first in the way a different model would be. The cross-check described below used a model from a different company.</p>
+      <p>Scale and changes: for the 28 audits with recorded totals, each used 26 to 48 AI agents. The procedure was revised sixteen times, mostly to reduce cost and fix tools; the four severity definitions were identical in every saved version, so the ratings are comparable across audits. The setup test-run and supplement comparison were added after the Chen et al. audit, and the 2015 Wikipedia paper was the pilot.</p>
+    </section>
+
+    <section class="section prose">
+      <h2>How errors were rated</h2>
+      <dl class="levels"><dt class="sev-Critical">Critical</dt><dd>A headline conclusion is false or unsupported in the paper’s target setting, and no routine repair restores it.</dd><dt class="sev-Major">Major</dt><dd>A central result, method, or key claim fails for a substantial reason. Repairing it changes what the paper establishes, for example by requiring an assumption the application may not satisfy, changing the estimand, or weakening the conclusion. </dd><dt class="sev-Moderate">Moderate</dt><dd>A substantive error with limited reach. A reader who relies on what is printed would be led astray in a material but limited way.</dd><dt class="sev-Minor">Minor</dt><dd>A real error with inconsequential effects. Nothing a reader takes from the work changes.</dd></dl>
+      <p>Severity measures the consequence for a reader who relies on what is printed, not whether a sentence is literally false. Raters followed a written decision procedure and wrote down, for every item rated Moderate or above, what a reader would get wrong and by how much.</p>
+      <h3>Terms used on the paper pages</h3>
+      <dl class="gloss">
+        <dt>Clarity note</dt><dd>Loose wording whose intended meaning a competent reader would reliably take, and that meaning is correct. Listed, not counted as an error.</dd>
+        <dt>Group</dt><dd>Several errors that share a cause or bear on the same claim, rated together and counted once. Group IDs start with J, G or P; single items start with C (candidate). Two audits used their own labels: in the 2016 transphobia audit, F1-F7 are the Major and Moderate findings (most of them groups) and m1-m17 the Minor ones; in Hernandez et al., N01-N05 are items found when the pre-registrations were checked after the report. Items found by Codex start with R or UF. An ID ending in g (Fox News, Hernandez et al.) is a group named after its lead item.</dd>
+        <dt>Rating could change</dt><dd>The rating depends on a fact the public record could not settle (called "provisional" in the audit reports). For a Major or Moderate finding, a line says which fact, and which way it would move the rating; in the Minor tables it is a tag only.</dd>
+        <dt>Not flagged</dt><dd>Not stated in the paper or its supplement, or described there but not identified as a departure or omission. The audits did not assess, and make no claim about, why.</dd>
+        <dt>Not disclosed</dt><dd>Not stated in the paper or its supplement. The audits did not assess, and make no claim about, why.</dd>
+        <dt>Abbreviations</dt><dd>PAP: pre-analysis plan (pre-registration). SI, SM, OA: supplementary information or online appendix. CI: confidence interval. SE: standard error. SD: standard deviation. ITT: intention-to-treat effect. CACE: complier average causal effect. DID or TWFE: difference-in-differences, two-way fixed effects. RI: randomization inference. FDR: false discovery rate. BKY: the Benjamini-Krieger-Yekutieli false-discovery-rate procedure. Padj: adjusted p-value. CR2: a small-sample correction to clustered standard errors. fn: footnote.</dd>
+      </dl>
+    </section>
+
+    <section class="section prose">
+      <h2>What the audit cannot tell you</h2>
+      <ul>
+        <li><b>Recall is unknown.</b> No one has measured how many real errors the audits missed. Codex's independent audits found 26 that the Claude audits had missed (now included and labelled), and a test of this site's sample audit prompt found a data error in the 2018 mentor paper that the full audit and both Codex audits had missed. So there are certainly others. A paper with no finding listed is not thereby shown to be correct.</li>
+        <li><b>AI judgments can be wrong.</b> Every finding, rating and code here was made by AI models. The procedure checks agents against each other, but the audit agents share one model family and may share blind spots. The cross-check by a second company's model reduces that risk but does not remove it.</li>
+        <li><b>Self-selected and self-run.</b> The author chose to run these audits on his own work, ran the procedure, and answered each audit's setup questions, which set what non-public material and checks were in scope. Each paper's page lists those decisions. He set one rating himself, lowering it from Critical to Major (<a href="/audits/kalla2018-mentor/#f-C201">2018 mentor paper</a>). He did not edit any other rating, or any finding, but one rule he added after seeing results lowered 12 ratings ("A rule added after the results", below).</li>
+        <li><b>Public record.</b> The findings rest on public materials, plus the author's answers to setup questions where noted. He usually limited the audits to public materials so that anyone could repeat them. The cost is that some questions his own files might answer stay open. Where a finding also rests on material that is not public (later re-checks of three papers against the authors' own files or records), it is labelled on its page.</li>
+        <li><b>Scrutiny was not symmetric.</b> Every rating of Moderate or above got a second rater, Codex's check and, where the systems disagreed, the two-system panel, so most of the later checks could only confirm or lower those ratings. Minor ratings got a second rater only in a random 15% sample and were never checked by Codex, so a Minor that deserved a higher rating was less likely to be caught. Where a second rater did rate items the first had called Minor (558 across the audits), it rated 8 of them higher.</li>
+        <li><b>Not peer review, not a replication.</b> The audits check each paper against its own materials. They do not collect new data or judge the paper's importance.</li>
+      </ul>
+    </section>
+
+    <section class="section prose">
+      <h2>How this site's summaries were coded</h2>
+      <p>After the audits, a second set of AI judges coded each Major and Moderate finding for this site. For each measure two judges worked independently from the findings with the severity rating hidden, and a third judge settled disagreements, seeing the two codings in random order without knowing which judge gave which.</p>
+      <ul>
+        <li><b>Kind of error</b>: computation, inference or description, with subtypes. Each finding is assigned to the problem underneath it: an analysis or code defect is counted under Computation or Inference even when it also leads to an overstated sentence, and a claim in the text that goes beyond correct numbers is counted under Description. Judges agreed on 92% of types (Cohen's kappa 0.91). After a reviewer said two Major findings' types read as harsher than their text, a checker read every Major and Moderate finding against its type and flagged none beyond those two, which the procedure included automatically (it judged both existing codes defensible but close); under a procedure fixed in advance, two fresh judges who did not see the existing codes coded them again together with 20 unflagged findings drawn at random, and 2 of the 2 changed (minimal effects J01 from a code error to a departure or omission the paper does not flag; shared demographics J01 from a code error to an analysis that does not fit the design, a power simulation that leaves out sampling error). On the 20 unflagged findings, one fresh judge's type differed from the existing one on 2 and the other's on 3; those were not changed.</li>
+        <li><b>Effect on the result</b>: for the 84 computation and inference findings, what the correction does to the one printed result each chiefly concerns, and whether that result is core or secondary. This was added on 23 December 2026, after the audits and their results were known; its rules were fixed before any coding. A result counts as changed if it flips sign, gains or loses significance at the 5% level, moves by 25% or more, or leaves the paper's own 95% interval. If the record gives no corrected number, or only numbers that depend on untestable assumptions, it goes in the group whose effect can't be determined, as do numbers the paper's files do not reproduce for reasons the audit could not establish. The judges used slightly finer codes, combined here into four groups. They agreed on 81 of 84 effects (kappa 0.95) and 81 of 84 core-or-secondary codes (kappa 0.91); a third settled the 6 findings in dispute. All three were Claude models, which can make agreement look higher than independent readers would reach. Changed numbers are split by the separate code for effect on the statement, described next, which was assigned before this one existed. It changes no finding or rating.</li>
+        <li><b>Effect on the statement</b>: what correcting the finding does to the printed statement it concerns. Agreement 89% (kappa 0.85).</li>
+        <li><b>Central conclusion and headline claims</b>: the main finding stated in the title (or in the abstract when the title states none, as for a question, a topic or a method), identified by the judges under that fixed rule, which asks for the paper's exact words (for three papers, selective exposure, candidate ideology and field design, the judges' quote shortens the paper's wording and keeps its key phrases in quotation marks), and each headline claim the audit checked, judged after all Major and Moderate errors are corrected. These judges also saw the final kind and effect codes. Agreement on the central conclusion's fate: 24 of 27 papers (kappa 0.81); on headline claims, 93% (kappa 0.90). Each paper's page also shows the audit report's own status for each claim, which is the audit's description rather than this coding. After this site's accuracy checks flagged 41 of these codes as possibly out of line with the reports, two fresh blind judges decided them again under a procedure fixed in advance, and 30 changed: of the 20 fate changes, 13 moved to a less favourable fate for the paper and 7 to a more favourable one, and the other changes corrected whether a claim is in the title or abstract. As a check, the judges also coded 20 unflagged claims chosen at random, without being told which they were; they differed from the existing code on 3 of them, which were left unchanged.</li>
+      </ul>
+      <p>The 28th paper was added on 19 November 2026, once its replication archive was released, and the 29th (Colao et al. 2026) on 23 December 2026, after the journal published it. Both were coded afterwards by the same procedure with fresh judges; the agreement figures above are for the first 27. The 29th paper's central conclusion was coded twice. Two judges first coded it "Holds in narrower form"; after the cross-check added an error and corrected others, two new judges, who did not see the first codes, coded it "Not settled by the data". The site shows the second code, under a rule set before the coding. The definitions were written before coding began and were not changed after the results were seen. A first paper-level measure was set aside after coding, because it labelled a paper "Overturned" whenever any clause of its abstract was contradicted. Under it, 2 papers were labelled "Overturned" (Broockman et al. 2021, on COVID trials, and Broockman and Kalla 2024, on candidate ideology) . The central-conclusion measure shown here was defined to replace it before any of its own coding began; the earlier codes are kept in the project's records.</p>
+
+      <h3>What correcting each error does to the statement it concerns</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Correcting the error</th><th class="n">Major</th><th class="n">Moderate</th><th class="n">All</th></tr></thead>
+        <tbody><tr><td>Strengthens it</td><td class="n zero">0</td><td class="n ">6</td><td class="n ">6</td></tr><tr><td>No material change</td><td class="n zero">0</td><td class="n ">24</td><td class="n ">24</td></tr><tr><td>Narrows it</td><td class="n ">20</td><td class="n ">47</td><td class="n ">67</td></tr><tr><td>Leaves it unsettled</td><td class="n ">44</td><td class="n ">39</td><td class="n ">83</td></tr><tr><td>Shows that one statement was wrong</td><td class="n ">5</td><td class="n ">22</td><td class="n ">27</td></tr><tr><td>Effect unknown</td><td class="n zero">0</td><td class="n ">5</td><td class="n ">5</td></tr><tr class="fam"><td>Total</td><td class="n">69</td><td class="n">143</td><td class="n">212</td></tr></tbody>
+      </table></div>
+      <p>Each row is about the one printed statement a finding concerns, often a single number or sentence. It is not a verdict on the paper: no paper's central conclusion was found to be wrong.</p>
+      <ul>
+        <li><b>Narrows it</b>: the statement holds at a smaller size or narrower scope, or with lower but still conventional certainty.</li>
+        <li><b>Leaves it unsettled</b>: the data are consistent with the statement but do not establish it.</li>
+        <li><b>Shows that one statement was wrong</b>: the paper's own data or tables, or a source it cites, point against that sentence or number. For example, one paper calls its samples "slightly" more educated than the national benchmark, while its own table shows gaps of 9 to 30 percentage points. No estimate in that paper changes.</li>
+      </ul>
+      <p class="note">The 960 Minor errors are not scored here because the raters judged that fixing them would not change what a reader takes from the paper. The judges' code for "Shows that one statement was wrong", and for claims that do not hold, was named "contradicted"; the wording shown here was changed on 23 December 2026, and no code changed.</p>
+      <h3>Which way errors point</h3>
+      <p>Most errors favour no claim: 724 of the 1,172 are typos, labels, citations, gaps in documentation, or numbers wrong in a way that helps no result, and 61 could not be classified or are not coded. Of the 387 that point one way, 352 make a result look stronger than it is and 35 make it look weaker. The audit was built to look for overstatement, and it probably catches overstatement more readily than understatement, so this share describes what was found, not necessarily what is there. (Judges agreed on 93% of these codes, kappa 0.84.)</p>
+    </section>
+
+    <section class="section prose">
+      <h2>A fact-check of this site's wording</h2>
+      <p>The summaries, "what still stands" and corrections shown for the 211 Major and Moderate findings were drafted by Claude for this site, not by the audits. On 4 November 2026 (19 November for the 10 entries of the paper added then, and 23 December for the 9 of the one added then) fresh Claude agents checked each statement in them against the paper, its supplement, its pre-registration and the audit's files, recomputing numbers where needed. The audits' own headline wording was checked too, but it is never changed: it stays as the record of what each audit said.</p>
+      <ul>
+        <li><b>Order of checking.</b> 7 entries on two papers were checked first, after wording problems were pointed out in some of them; 5 had at least one problem (11 imprecise statements, none wrong). Because those 7 were not chosen at random, a random sample of 20 of the other 185 entries was checked next. Every one of the 20 had at least one problem (95% interval 84% to 100%), though none was wrong: 43 statements were imprecise and 1 unsupported. That met the rule set before the check for checking every entry, so the other 165 were then checked with the same instructions, as were the 10 entries of the paper added on 19 November and the 9 of the one added on 23 December.</li>
+        <li><b>What the checkers found.</b> Across all 211 entries, 165 (78%) had at least one problem. The checkers classed 24 statements, in 21 entries, as wrong: wrong page numbers, rounding, values taken from a superseded file, and misstatements of what a computation, a passage of the paper or a result shows. They classed 16 as unsupported by the record, and 335 as imprecise (true only with a qualification, or stated too broadly or too narrowly).</li>
+        <li><b>None changed a finding.</b> Checkers were told to report, not fix, any wrong statement that would change whether a finding holds or what correcting it does to the paper. They reported none.</li>
+        <li><b>Fixes were checked before use.</b> Each proposed fix went to a second fresh agent, which accepted 335, revised 48 and rejected 4 because the original was accurate. Only accepted and revised fixes were applied. The 163 findings whose wording changed carry a dated note saying so. No rating changed.</li>
+      </ul>
+      <p>The counts above are of problems as the checkers raised them. The checkers and verifiers are the same model family as the agents that drafted the text, so this check reduces errors in the site's wording but does not rule them out.</p>
+    </section>
+
+    <section class="section prose">
+      <h2>A second AI system as a check</h2>
+      <p>The audits described above were run by Claude agents (Anthropic). A second AI system from a different company, OpenAI's Codex (GPT-6.1-Sol), then examined the same papers. It worked in separate folders, and a script checked its logs afterwards to confirm that it opened none of the audit files it was not given. Codex's verdicts changed nothing by themselves: every change they led to went through a fresh Claude agent that was not told where the question came from, or through the two-system rating panel described below.</p>
+      <h3>In short</h3>
+      <ul>
+        <li>Two independent systems each found errors the other missed, so neither finds everything. The counts here are what at least one system found and a fresh agent confirmed, not a census of every error.</li>
+        <li>Codex rarely found errors that Claude's much larger audits had missed, and nearly all of those were Minor. That suggests the Claude audits missed few Moderate-and-above errors that Codex could find, but says nothing about errors both systems would miss.</li>
+        <li>When both systems see the same defect, they mostly agree on how serious it is. The hard cases, where they did not, are marked on each finding.</li>
+      </ul>
+      <h3>How the check worked</h3>
+      <ol>
+        <li><b>An independent audit of every paper.</b> Codex audited all 29 papers from the paper, supplement and archive, at high reasoning effort, without seeing the Claude audits. Each audit was one Codex session, in which a lead agent split the work among 3 to 5 helper agents of its own (for example one checking the code, one the pre-registration, one the claims) and combined their results.</li>
+        <li><b>Blind matching.</b> Judges who did not know which list came from which system matched each Codex error to the Claude findings for the same paper, as the same defect or an overlapping one. A judge can miss a loose overlap. When the coauthor comparison (below) was redone with a second judge and an adjudicator, the two judges agreed on all but 5 of 77 pairs, but asking about specific pairs found 2 more overlaps. So the figures for how many Claude findings Codex also raised, which rest on matching alone, are if anything low. The share of Codex's errors already in the Claude audits is less affected, since every unmatched Codex error was also looked up in the Claude audits' full records.</li>
+        <li><b>Codex-only errors.</b> Each Codex error with no match was looked up in the Claude audits' full records. Those never raised there, or raised and set aside by a validator, were checked by a fresh Claude validator from the paper, supplement and archive and, if confirmed, rated by a fresh rater who was not told where they came from.</li>
+        <li><b>Codex's check of every Claude finding.</b> Codex was given every Claude finding rated Moderate or above and asked whether it holds. Where it disputed a checkable fact, a fresh Claude validator re-checked that fact.</li>
+        <li><b>A two-system rating panel.</b> Where the systems disagreed about a rating, about whether something is an error at all, or about the facts behind a finding that was then re-rated, one fresh rater from each system rated it again, from the same packet and without being told the earlier ratings.</li>
+        <li><b>More reasoning effort.</b> Codex audited every paper again at its highest setting. Those runs were matched blind against both the Claude audits and the high-effort runs, and their unmatched errors went through the same checks.</li>
+      </ol>
+
+      <details class="more"><summary>Who found what</summary><div class="body prose">
+      <p class="note">Every error on this site, by which system's independent audit raised it. "Both" means blind judges matched it to an error in the other system's audit of the same paper.</p>
+      <div class="stack" style="gap:8px"><h3>Major and Moderate errors <span class="mono muted" style="font-size:14px">212</span></h3>
+    <div class="bar" role="img" aria-label="107 Both systems, 103 Claude only, 2 Codex only"><i style="width:50.471698113207545%;background:var(--sys-both)"></i><i style="width:48.58490566037736%;background:var(--sys-claude)"></i><i style="width:0.9433962264150944%;background:var(--sys-codex)"></i></div>
+    <div class="legend"><span class="sys sys-both"><i></i>Both systems <b class="mono" style="color:var(--ink)">107</b></span><span class="sys sys-claude"><i></i>Claude only <b class="mono" style="color:var(--ink)">103</b></span><span class="sys sys-codex"><i></i>Codex only <b class="mono" style="color:var(--ink)">2</b></span></div></div>
+      <div class="stack" style="gap:8px"><h3>Minor errors <span class="mono muted" style="font-size:14px">960</span></h3>
+    <div class="bar" role="img" aria-label="256 Both systems, 680 Claude only, 24 Codex only"><i style="width:26.666666666666668%;background:var(--sys-both)"></i><i style="width:70.83333333333333%;background:var(--sys-claude)"></i><i style="width:2.5%;background:var(--sys-codex)"></i></div>
+    <div class="legend"><span class="sys sys-both"><i></i>Both systems <b class="mono" style="color:var(--ink)">256</b></span><span class="sys sys-claude"><i></i>Claude only <b class="mono" style="color:var(--ink)">680</b></span><span class="sys sys-codex"><i></i>Codex only <b class="mono" style="color:var(--ink)">24</b></span></div></div>
+      <p>Each system's independent audit, set against the other's. "Also raised" means a blind judge matched the item to one in the other system's audit of the same paper, as the same defect or an overlapping one. Severity is as each system rated it. Counts in this table are as of the comparison, before later re-ratings, so they differ slightly from the site totals.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Errors raised by</th><th class="n">Raised</th><th class="n">Also raised by the other</th><th class="n">Share</th></tr></thead>
+        <tbody>
+          <tr class="fam"><td colspan="4">Claude's audits</td></tr>
+          <tr class="sub"><td>Major</td><td class="n">67</td><td class="n">32</td><td class="n">48%</td></tr>
+          <tr class="sub"><td>Moderate</td><td class="n">149</td><td class="n">74</td><td class="n">50%</td></tr>
+          <tr class="sub"><td>Minor</td><td class="n">917</td><td class="n">259</td><td class="n">28%</td></tr>
+          <tr class="fam"><td colspan="4">Codex's audits</td></tr>
+          <tr class="sub"><td>Moderate or above</td><td class="n">99</td><td class="n">90</td><td class="n">91%</td></tr>
+          <tr class="sub"><td>Minor</td><td class="n">276</td><td class="n">240</td><td class="n">87%</td></tr>
+        </tbody></table></div>
+      <p>So the two systems are far from symmetric. Most of what Codex raised, Claude's audits had already raised; a single Codex audit raised about half of Claude's Moderate-and-above findings and about three in ten of its Minor ones. Part of this is volume: the Claude audits used dozens of agents per paper (typically about 30), each with a narrow task, while each Codex audit was one session with 3 to 5 helper agents.</p>
+      <p><b>What happened to the 45 Codex errors with no match.</b> 23 were already in the Claude audits' records, as members of grouped findings whose headlines the matchers saw. 1 had been raised in a Claude audit and set aside by its validator. 21 had never been raised. 1 had been raised only in part (on the 28th paper), and its unraised part was treated as never raised. A fresh Claude validator checked the 22 that were never raised (in whole or in part) or were set aside and confirmed 21. A fresh rater rated those as 2 Moderate and 17 Minor errors, and put 2 out of scope because they concern only a codebook. Together with the confirmed errors from the higher-effort runs, these are the 26 errors marked "Found by Codex only" on the site. They are included in the counts and charts.</p>
+      </div></details>
+
+      <details class="more"><summary>Codex's check of each Claude finding, and how often the systems agree on severity</summary><div class="body prose">
+      <p>Asked directly about each of the 216 Claude findings rated Moderate or above at the time (13 in a first round, the 28th paper's 10 in a third, the 29th's 8 in a fourth, the rest in a second), Codex confirmed 54 outright and 155 in part, did not confirm 6, and could not tell on 1. "In part" usually meant Codex reproduced the numbers but differed on a detail, a number, or how serious the problem is. No fresh Claude re-check of the disputed facts overturned a finding outright, but in 13 the main point held only in part or not as stated, or a support was weakened; those were re-rated (below). 86 corrections to a number, range, label or wording were applied; each corrected finding shows its final version, marked "revised 31 Oct after the cross-check" ("revised 19 Nov" for the 28th paper, "revised 23 Dec" for the 29th), and the audit reports keep the earlier wording beside a dated note. 13 findings whose main point held only in part, or whose numbers changed materially, were re-rated by a fresh rater (the 29th paper's one, by a rater from each system): 11 kept their rating, 1 rose and 1 fell. Each finding that was rated Moderate or above at the time shows the result of Codex's check on its paper's page.</p>
+
+      <h4>How often they agree on severity</h4>
+      <p>Where the blind matchers judged that both systems' audits had found the same defect, the two gave it the same severity in 134 of 152 pairs (88%). Codex rated higher in 14 and lower in 4. The 196 pairs of errors that only overlap are left out, because one item covers only part of the other and their ratings are not comparable.</p>
+      </div></details>
+
+      <h3>The two-system rating panel</h3>
+      <p>Disagreements were resolved by a rule fixed before any result: one fresh Claude rater and one fresh Codex run each rated the item from an identical packet, under the audit's written severity rules, without being told any earlier rating or which system wrote which text. The packet held the finding, any corrections from the re-checks, and the other system's argument or its own description of the problem, unattributed. If the two raters agreed, their rating is final. If not, the rating reached under the audit's procedure stands, and the finding says the systems disagree.</p>
+      <p>The panel re-rated 75 findings: those where Codex accepted the facts but disputed the interpretation or seriousness, those re-rated after a factual dispute, and those both systems found with different severities. In 35 the two raters agreed (in 9 of these the rating changed). In 12 both rated below the existing rating, and the finding took the higher of their two ratings, under the rule described next. In the other 28 they disagreed, and the existing rating stands, marked on the finding. The two ratings were within one level of each other in 67. These are the hard cases by construction, the ones the systems had already disagreed on, so agreement here is lower than on the matched pairs; two raters of the same system also disagree on hard cases, and in the audits themselves a third Claude rater settled every disagreement between the first two.</p>
+      <h3 id="amended-rule">A rule added after the results</h3>
+      <p>This is the one rating rule changed after the results were known, by the author's decision, and every finding it changed moved in his papers' favour. Under the original rule, a finding kept its rating whenever the two panel raters gave different ratings, even when both rated it lower; in one case both judged a Major finding not to be an error at all. Under the added rule, where the two raters disagree but both rate a finding below the audit's rating, it takes the higher of their two ratings (the one nearer the audit's), and where both rate it above, the lower. No finding had both raters above the audit's rating, so the rule could only move findings down, and it was adopted knowing that. Before it, the panel's agreed changes under the rule fixed in advance had moved 6 ratings up and 2 down (the 28th paper's panel later moved 1 more up).</p>
+      <p>It changed 12 findings: 10 became Minor and 2 were withdrawn as not errors. Under the original rule the totals would be 0 Critical, 71 Major, 153 Moderate and 950 Minor, against the 0, 69, 143 and 960 shown. The rule was then applied as written to the 28th paper's panel on 19 November 2026, where it moved one finding to Minor, and to the 29th paper's on 23 December, where it moved none. As a result, 8 claim fates moved to Holds (Santoro et al. 2025 has two; Broockman and Kalla 2023, Kalla, Levine and Broockman 2022, Kalla and Porter 2022, Ternovski et al. 2022, Kalla and Aronow 2015 and Broockman, Elmendorf and Kalla 2026 on sociotropic aesthetics one each); no central conclusion changed. Each is listed on its paper's page under "Re-rated or withdrawn after the two-system panel", with both raters' ratings and reasons.</p>
+      <details class="more"><summary>The panel in more detail</summary><div class="body prose">
+      <p>Claude's rater matched the existing rating 47 times and Codex's 31 times. Where they differed, Codex's rater was higher 16 times and lower 22 times.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>By kind of disagreement</th><th class="n">Findings</th><th class="n">Same rating</th><th class="n">Within one level</th><th class="n">Codex higher / lower</th></tr></thead><tbody>
+        <tr><td>Codex accepted the facts, disputed interpretation or seriousness</td><td class="n">47</td><td class="n">21</td><td class="n">39</td><td class="n">4 / 20</td></tr><tr><td>Re-rated after a factual dispute</td><td class="n">13</td><td class="n">9</td><td class="n">13</td><td class="n">4 / 0</td></tr><tr><td>Same defect, different severities</td><td class="n">18</td><td class="n">7</td><td class="n">18</td><td class="n">8 / 3</td></tr>
+        </tbody></table></div>
+      <p class="note">Two findings are in two kinds. Codex's rater was more lenient than Claude's on interpretation disputes and harsher on same-defect pairs.</p>
+      </div></details>
+
+      <h3>More reasoning effort</h3>
+      <p>To see whether Codex finds more when it thinks longer, all 29 papers were audited again at its highest setting ("ultra"), with the same instructions. For each paper, one blind judge matched three pairs of lists (Claude and ultra, Claude and high effort, high and ultra), so both settings are set against the same Claude list by the same judge.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Claude's findings also raised by Codex</th><th class="n">High effort</th><th class="n">Ultra</th><th class="n">Either run</th></tr></thead><tbody>
+          <tr><td>Moderate or above (of 209)</td><td class="n">110</td><td class="n">115</td><td class="n">130</td></tr>
+          <tr><td>Minor (of 933)</td><td class="n">267</td><td class="n">303</td><td class="n">344</td></tr>
+        </tbody></table></div>
+      <p class="note">Claude counts are as of this comparison and leave out errors Codex found earlier, so they differ slightly from the site totals and from the table above.</p>
+      <ul>
+        <li>Ultra raised about as many of Claude's Moderate-and-above findings as high effort did (115 and 110 of 209), and somewhat more of its Minor ones (303 against 267 of 933). Two runs together raised more than either alone (130 and 344): each run raised findings the other missed, so a single run at either setting misses some that another run would find.</li>
+        <li>Of the ultra runs' 410 errors, 321 matched something the high-effort run had raised on the same paper.</li>
+        <li>10 ultra errors were in neither system's earlier findings (never raised, or raised and set aside by a validator), plus 2 that concern only a codebook and were routed out of scope. A fresh Claude validator confirmed 9; a fresh rater rated 7 as Minor errors and 2 as a clarity note. The 7 errors are on the site as "Found by Codex only"; the clarity note is listed with its paper's clarity notes.</li>
+      </ul>
+      <p class="note">The matching for the first 3 papers was redone under this design; their new errors had already been looked up and checked from the first matching.</p>
+
+    </section>
+
+    <section class="section prose" id="prereg">
+      <h2>Pre-registration across the papers</h2>
+      <p>23 papers have a pre-registration that their audit checked against the paper, and 1 more, Broockman et al. 2024 (shared demographics), reuses other studies' registered analyses. 4 have none, and for Kalla and Broockman 2016 the paper names none but registries were not searched. Across them, 128 of the counted errors concern the registered plan (0 Critical, 22 Major, 28 Moderate, 78 Minor). The table lists papers from most such errors to fewest. The last three columns give the kind of error; one error can be of more than one kind, so they can add up to more than the total.</p>
+      <div class="tablewrap"><table><thead><tr><th>Paper</th><th class="n">Errors about the plan</th><th class="n">Moderate or above</th><th class="n first">Departures not flagged</th><th class="n">Registered analyses not reported</th><th class="n">Wrong statements about the plan</th></tr></thead><tbody>
+      <tr><td><a href="/audits/kalla2015-wikipedia/">Kalla and Aronow 2015</a></td><td class="n"><b>13</b></td><td class="n">2</td><td class="n first">8</td><td class="n">6</td><td class="n">3</td></tr><tr><td><a href="/audits/kalla2023-narrative-strategies/">Kalla and Broockman 2023</a></td><td class="n"><b>10</b></td><td class="n">4</td><td class="n first">7</td><td class="n">7</td><td class="n">3</td></tr><tr><td><a href="/audits/chen2026-llm-persuasion/">Chen et al. 2026</a></td><td class="n"><b>9</b></td><td class="n">1</td><td class="n first">4</td><td class="n">3</td><td class="n">4</td></tr><tr><td><a href="/audits/hernandez2025-abortion-frames/">Hernandez et al. 2025</a></td><td class="n"><b>7</b></td><td class="n">2</td><td class="n first">4</td><td class="n">3</td><td class="n">2</td></tr><tr><td><a href="/audits/broockman2023-campaign-effects/">Broockman and Kalla 2023</a></td><td class="n"><b>7</b></td><td class="n">3</td><td class="n first">3</td><td class="n">3</td><td class="n">2</td></tr><tr><td><a href="/audits/kalla2022-moral-reframing/">Kalla et al. 2022</a></td><td class="n"><b>7</b></td><td class="n">1</td><td class="n first">4</td><td class="n">4</td><td class="n">3</td></tr><tr><td><a href="/audits/ternovski2022-deepfakes/">Ternovski et al. 2022</a></td><td class="n"><b>7</b></td><td class="n">1</td><td class="n first">2</td><td class="n">3</td><td class="n">4</td></tr><tr><td><a href="/audits/kalla2020-exclusionary-attitudes/">Kalla and Broockman 2020</a></td><td class="n"><b>7</b></td><td class="n">4</td><td class="n first">5</td><td class="n">4</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2026-symbolic-housing/">Broockman et al. 2026 (symbolic housing)</a></td><td class="n"><b>6</b></td><td class="n">4</td><td class="n first">1</td><td class="n">5</td><td class="n">1</td></tr><tr><td><a href="/audits/kalla2022-political-ambition/">Kalla and Porter 2022</a></td><td class="n"><b>6</b></td><td class="n">1</td><td class="n first">1</td><td class="n">2</td><td class="n">4</td></tr><tr><td><a href="/audits/santoro2025-listening/">Santoro et al. 2025</a></td><td class="n"><b>5</b></td><td class="n zero">0</td><td class="n first">3</td><td class="n">1</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2024-practitioners/">Broockman et al. 2024 (practitioners)</a></td><td class="n"><b>5</b></td><td class="n">3</td><td class="n first">4</td><td class="n">2</td><td class="n">2</td></tr><tr><td><a href="/audits/kalla2022-outside-lobbying/">Kalla and Broockman 2022 (outside lobbying)</a></td><td class="n"><b>5</b></td><td class="n">4</td><td class="n first">2</td><td class="n">5</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2016-transphobia/">Broockman and Kalla 2016</a></td><td class="n"><b>5</b></td><td class="n">4</td><td class="n first">4</td><td class="n">3</td><td class="n">3</td></tr><tr><td><a href="/audits/colao2026-endorsements/">Colao et al. 2026</a></td><td class="n"><b>4</b></td><td class="n">1</td><td class="n first">2</td><td class="n">1</td><td class="n">3</td></tr><tr><td><a href="/audits/broockman2023-affective-polarization/">Broockman et al. 2023</a></td><td class="n"><b>4</b></td><td class="n">2</td><td class="n first">3</td><td class="n">1</td><td class="n">3</td></tr><tr><td><a href="/audits/kalla2022-voter-outreach/">Kalla and Broockman 2022 (voter outreach)</a></td><td class="n"><b>4</b></td><td class="n">2</td><td class="n first">2</td><td class="n">3</td><td class="n">1</td></tr><tr><td><a href="/audits/kalla2021-correcting-bias/">Kalla and Porter 2021</a></td><td class="n"><b>4</b></td><td class="n">2</td><td class="n first">4</td><td class="n">1</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2025-fox-news/">Broockman and Kalla 2025 (Fox News)</a></td><td class="n"><b>3</b></td><td class="n">2</td><td class="n first">3</td><td class="n">1</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2021-covid-trials/">Broockman et al. 2021</a></td><td class="n"><b>3</b></td><td class="n">1</td><td class="n first">2</td><td class="n">2</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2024-shared-demographics/">Broockman et al. 2024 (shared demographics)</a></td><td class="n"><b>2</b></td><td class="n">1</td><td class="n first">2</td><td class="n zero">0</td><td class="n">1</td></tr><tr><td><a href="/audits/kalla2018-mentor/">Kalla et al. 2018</a></td><td class="n"><b>2</b></td><td class="n">2</td><td class="n first">1</td><td class="n">2</td><td class="n zero">0</td></tr><tr><td><a href="/audits/broockman2017-field-design/">Broockman et al. 2017</a></td><td class="n"><b>2</b></td><td class="n">2</td><td class="n first">1</td><td class="n">2</td><td class="n">1</td></tr><tr><td><a href="/audits/broockman2026-sociotropic-aesthetics/">Broockman et al. 2026 (sociotropic aesthetics)</a></td><td class="n"><b>1</b></td><td class="n">1</td><td class="n first">1</td><td class="n">1</td><td class="n">1</td></tr>
+      <tr class="tot"><td><b>All</b></td><td class="n"><b>128</b></td><td class="n"><b>50</b></td><td class="n first"><b>73</b></td><td class="n"><b>65</b></td><td class="n"><b>47</b></td></tr>
+      </tbody></table></div>
+      <p class="note">78 of the 128 are Minor. Built after the audits from their current findings, not part of the audit procedure. Two coders built it independently from the same definitions and agreed on 122 of the 133 items either included, and on the tags of 108 of those 122; a blind adjudicator settled the 25 disagreements. It changes no finding or rating. Each paper's page lists its items.</p>
+      </section>
+    <section class="section prose">
+      <h2>Running an audit like this on your own work</h2>
+      <p>What this project suggests for a researcher who wants to audit their own papers this way. It describes what was done here; it is not a tested recipe. A sample prompt follows the list.</p>
+      <ul>
+        <li><b>Inputs.</b> The journal's typeset article (not a preprint), its official supplement, the replication archive, and the pre-registration where there is one. Fetch registrations from the registry and record their dates and file hashes. Expect to install old software versions, or to note where you could not.</li>
+        <li><b>Scale.</b> Here each audit used about 26 to 48 AI agents and typically took about 1.5 to 3.5 hours from start to finish (15 of the 18 audits with recorded times); a few took longer, and the longest, the Fox News audit, took about 22 hours because its replication code ran for 16.5 hours. One independent Codex session with a few helper agents per paper raised about half of the full audits' Moderate-and-above findings and about three in ten of their Minor ones. A single-session audit is useful, but it misses a great deal. For the 24 audits whose records give both totals, the audits used 773 agents and about 182 million tokens of agent work in all, as the agents reported it; that leaves out the session that ran each audit and every later check on this site.</li>
+        <li><b>Separate the roles.</b> The agent that raises a possible error should never be the one that checks it, and the agent that rates it should see only the checked facts, not who raised it or why. Here a second rater who had not seen the first rating, and a third to settle disagreements, rated each serious item.</li>
+        <li><b>Write every rule down before the results.</b> Severity definitions, what counts as an error, how disagreements are settled, and how summary figures are coded. The one rule changed here after results were seen (<a href="/audits/methods/">A rule added after the results</a>) is disclosed, and it could only move ratings in one direction; avoid needing one.</li>
+        <li><b>Use a second, different system.</b> A model from another company found errors the first missed (26, nearly all Minor) and disagreed on some ratings. Two runs of it together raised more of the first system's findings than either alone, while its highest-effort setting alone did about as well as its standard one on the more serious findings (130 of the 209 Moderate-and-above findings at the time with either run, against 110 for the standard run and 115 for the highest-effort run).</li>
+        <li><b>Decide your own role in advance.</b> Say which questions you will answer (for example, whether to use non-public files), record each answer, and do not edit findings or ratings.</li>
+      </ul>
+      <h3>A sample prompt</h3>
+      <ol>
+        <li>Put the article in one folder, with its supplement, pre-analysis plan, data and code if you have them. Check your data agreements and ethics approval before giving an AI service anything that is not public.</li>
+        <li>Open the folder in an AI agent that can read files and run code, and paste in the prompt below.</li>
+        <li>Read the evidence for every serious item yourself before acting on it.</li>
+      </ol>
+      <p>One prompt is the easy version, and it will miss errors. To find more, run it again in a new session or on a different AI system and compare the reports.</p>
+      <p class="note">This prompt was written for this page. It is much shorter than the instructions the audits here used, and it was tested once, on one paper. There it raised all 9 of the full audit's Major and Moderate findings, plus a data problem the full audit had missed.</p>
+      <details class="more"><summary>Sample prompt: audit a paper</summary><pre class="prompt">I am an author of the paper in this folder. Audit it for errors. I want the truth: no reassurance and no inflation. The folder holds the article and, where I have them, its supplement, pre-analysis plan, data and code.
+
+Work in three steps, and use separate agents (subagents) so that no agent checks or rates its own work:
+- Step 1: two agents, working separately. Merge their lists yourself.
+- Step 2: new agents, about eight items each. Give each item as a neutral question, without saying who raised it or how serious it looked.
+- Step 3: one new agent, which sees only the checked facts.
+Give every agent the rules below. If you cannot start agents, tell me, do the steps in order yourself, and check your own list as skeptically as you would someone else's.
+
+STEP 1. FIND POSSIBLE ERRORS
+Read everything, start to finish. If there is code, run it as written on a copy and compare every printed number with its output. Then check:
+- the code against the paper's description of it;
+- standard errors and tests against the design;
+- attrition, contact and exposure by arm;
+- each claim in the title, abstract, introduction and conclusion against the estimate behind it;
+- each claim of no effect against its confidence interval;
+- each claimed difference against a direct test of that difference;
+- the paper against the pre-analysis plan, line by line.
+Look for errors that make results look too weak as well as too strong. Include items you doubt.
+
+STEP 2. CHECK EACH ONE
+Look as hard for reasons the paper is right as for reasons it is wrong. Decide whether each item is confirmed, partly confirmed (keep only the part that holds), not an error, or impossible to determine from these files.
+
+STEP 3. RATE WHAT WAS CONFIRMED
+Rate each error by what a reader who relies on the paper would lose, not by how careless it looks.
+- Critical: A headline conclusion is false or unsupported in the paper’s target setting, and no routine repair restores it.
+- Major: A central result, method, or key claim fails for a substantial reason. Repairing it changes what the paper establishes, for example by requiring an assumption the application may not satisfy, changing the estimand, or weakening the conclusion.
+- Moderate: A substantive error with limited reach. A reader who relies on what is printed would be led astray in a material but limited way.
+- Minor: A real error with inconsequential effects. Nothing a reader takes from the work changes.
+Loose wording that a competent reader would understand correctly is not an error.
+
+RULES
+- Every finding needs evidence I can check: an exact quote with its page, or a saved script and its output.
+- Never state a number you did not read in a file or compute with a saved script.
+- Never adjust the code, data or sample to match a printed number.
+- Do not search for critiques or replications of this paper.
+- Do not change my files.
+
+Write report.md in plain language, most serious errors first. For each, give the location, the exact quote, what is wrong, the evidence, a corrected sentence or number, and what in the paper still stands. End with what you could not determine and what you did not check.</pre></details>
+      <h3>Before submitting a paper: the most common serious errors here</h3>
+      <p>Among the 212 Major and Moderate findings on this site, the most common kinds are listed below. The sample prompt after the list asks an AI to check a draft for them.</p>
+      <ul><li><b>Effect claimed beyond the estimates</b> (41). Read each sentence against the table it summarizes.</li><li><b>Code or data error</b> (30). Re-run the code against the text: every subset, operator and file should do what the paper says.</li><li><b>Misdescription of data, methods or sources</b> (22). Check every description of the sample, procedure and cited sources against the record.</li><li><b>Threat to the estimate</b> (19). Check attrition, contact and exposure by arm, and say what the estimate assumes.</li><li><b>Departure or omission the paper does not flag</b> (19). Compare the paper with the pre-analysis plan line by line and disclose every departure.</li><li><b>Mechanism not isolated</b> (18). Say which component of a bundled treatment the design can and cannot isolate.</li></ul>
+      <p class="note">Like the prompt above, this one was written for this page and has not been tested.</p>
+      <details class="more"><summary>Sample prompt: check a draft before submitting</summary><pre class="prompt">This folder holds a draft paper, its supplement, its code and data, and its pre-analysis plan. Check the draft before I submit it.
+
+1. List every claim in the title, abstract, introduction and conclusion. Beside each, put the estimate, interval and table it rests on, and say whether the sentence goes further than they do.
+2. Flag every statement of no effect or similar effects. Give the largest effect its interval allows.
+3. Flag every statement that one effect is larger than another without a test of the difference.
+4. Check that each outcome is named for what was measured, and that each claim stays within the sample and treatments studied.
+5. Say what each main estimate assumes about attrition, contact and exposure, and whether the draft reports the check.
+6. List every departure from the pre-analysis plan and every planned analysis not reported, and say whether the draft discloses it.
+7. Run the code from scratch and compare every printed number with its output.
+
+For each problem, give the location, the exact quote, the evidence, and a corrected sentence or number. Separate what you confirmed from what you only suspect. Do not edit any file.</pre></details>
+    </section>
+
+    <section class="section prose">
+      <h2>Coauthors' own audits</h2>
+      <p>Two of the coauthors have each posted their own list of errors and corrections in their research, covering three of these papers: P. M. Aronow, for Kalla and Aronow (2015) and Ternovski, Kalla and Aronow (2022), at <a href="https://pmaronow.github.io/llm-audit/">pmaronow.github.io/llm-audit</a>, and Sean Westwood, for Broockman, Kalla and Westwood (2023), at <a href="https://americaspoliticalpulse.com/about/sean-westwood/corrections">americaspoliticalpulse.com</a>. They played no part in these audits. Afterwards, two blind judges independently matched their entries to the items on this site, as for Codex; a third, blind adjudicator settled each pair only one judge had found.</p>
+      <ul>
+        <li>Of the 54 errors and corrections they list (leaving out clarity notes), 50 match an item here, as the same problem or an overlapping one. That includes all 3 they rated Moderate or above (Westwood's page gives no severities).</li>
+        <li>4 were raised by neither system here, all rated Minor by Aronow: how one supplementary table's "first fact" sample is built and malformed labels in three supplementary figures (2015), and free-text answers lost before hand-coding and the assumption behind a complete-case analysis (2022). They have not been checked here and are not counted.</li>
+        <li>In the other direction, their entries cover 11 of this site's 20 Moderate-or-above findings on those papers, and 60 of its 155 Minor ones.</li>
+        <li>Correction, 4 November 2026: the pairing was first done by a single judge. It was redone as described above. The judges agreed on 72 pairs and differed on 5. Three more pairs, named after the second judge's results, were also put to the adjudicator, and it ruled two of them overlapping (Wikipedia C029 and C099). Without those two, the coverage of this site's Moderate-or-above findings would be 9 of 20, as first reported. No rating or count of errors changed.</li>
+      </ul>
+    </section>
+  </div>
+  </main>
+  <footer>
+    <span>Site data built 2026-12-23. This site uses Google Analytics to count visits.</span>
+    <span>This project is Joshua Kalla's alone. His coauthors had no part in it, and nothing here speaks for them.</span>
+  </footer>
+</div>
+</body></html>
