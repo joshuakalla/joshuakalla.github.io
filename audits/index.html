@@ -1,4 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<script>document.documentElement.classList.add('js')</script><style>.js #plain{display:none}</style>
 <title>AI Audits of Joshua Kalla's Research</title>
 <meta name="description" content="I had AI audit my 29 published journal articles for errors. This site shows what it found, paper by paper.">
 <link rel="canonical" href="https://joshuakalla.com/audits/">
@@ -228,8 +229,236 @@ function countPage() {
       <a href="#overview">Overview</a><a href="#papers">Papers</a><a href="#methods">Methods</a><a href="#about">About</a><a href="https://joshuakalla.com/">Main site</a>
     </div>
   </nav>
-  <main id="app"></main>
-  <noscript><p>This page needs JavaScript to show the audits.</p></noscript>
+  <main id="app"><div id="plain">
+<h1>AI audits of Joshua Kalla's published research</h1>
+<p>Joshua Kalla is a professor of political science at Yale University. This is a plain-text summary of the site, written almost entirely by AI, which can be wrong. The full audits, with every finding, need JavaScript.</p>
+<p>I had AI audit all 29 journal articles I have published. It found 1,172 errors: 69 Major, 143 Moderate and 960 Minor. 28 of the 29 papers have at least one Major error. With every Major and Moderate error corrected, 15 of the 29 central conclusions hold, 8 hold in a narrower form, 6 are not settled by the data, and none was found to be wrong.</p>
+<p>Agents from Anthropic's Claude ran the main audit of each paper: they re-read the article and its supplement, re-ran the replication code, checked the pre-registration where one was available, and tested each claim against the evidence. Every error counted here was confirmed by an agent that had not raised it. As a check, a second AI system, OpenAI's Codex, audited every paper again on its own. This site reports what they found and what it means for each paper's conclusions.</p>
+<p>The findings, the ratings and nearly all of the writing here are the AI's. I set up the procedure and answered its setup questions, which are listed on each paper's page. I set one rating myself (explained below). I did not edit any other rating, or any finding. After seeing results, I added a rule for disagreements between the two AI systems, which lowered 12 ratings; without it there would be 71 Major and 153 Moderate errors. An earlier summary measure, which labelled 2 papers “Overturned,” was also replaced after its results were known. Methods explains both.</p>
+<p>This is my project alone: my coauthors had no part in it and were not consulted. The one exception is Colao et al. (2026), whose coauthors were told of problems an earlier audit found before publication. The problems included a Major coding error that affected part of one table, and we corrected it in the published paper. Nothing here speaks for my coauthors. I am responsible for this project and how it presents our work; it does not attribute any error to a particular author.</p>
+<h2>What the audits found</h2>
+<p>The standard audits found 0 Critical errors, the most serious of four levels, across the 29 papers. One error found later, in extra testing beyond the standard audit, was rated Critical by both AI raters. I count it as Major, because it concerns a secondary claim in a paper mainly about women.</p>
+<p>25 Major and Moderate ratings could change if facts the audits couldn't check were known: 20 could go up, 4 of them to Critical, and 5 could go down.</p>
+<p>Each paper has one central conclusion. With every Major and Moderate error corrected:</p>
+<p>15 papers: the conclusion holds.</p>
+<p>8 papers: it holds, but in a narrower form.</p>
+<p>6 papers: the data fit it but don't establish it ("not settled").</p>
+<p>0 papers: it does not hold.</p>
+<p>Titles and abstracts make 132 separate claims in all, including secondary ones. These did less well: 62 hold, 26 hold in a narrower form, 36 are not settled, 4 do not hold and 4 could not be judged. The audits also checked 286 claims elsewhere in the papers: 137 hold, 60 hold in a narrower form, 66 are not settled, 14 do not hold and 9 could not be judged.</p>
+<p>Critical: a conclusion stated in the title or abstract is unsupported, and no routine correction restores it.</p>
+<p>Major: a central result, method or key claim fails as printed; none shows a paper's central conclusion to be wrong.</p>
+<p>Moderate: material but limited.</p>
+<p>Minor: changes nothing a reader takes from the work.</p>
+<p>The typical paper has 0 Critical, 2 Major, 5 Moderate and 29 Minor errors. Nearly every paper has at least one Major error (28 of 29). A Major error usually concerns one key claim, often a secondary one, rather than the paper's central conclusion, so a paper can have several and its conclusion can still hold.</p>
+<p>The most common serious problem is a conclusion or description the correct numbers don't support: 41 of the 69 Major findings, among them 14 effects described beyond the estimates, 6 nulls claimed from non-significant results and 6 differences claimed without a test (the rest are 6 mislabelled measures, 4 claims generalized beyond the study and 5 departures or omissions the paper does not flag). Errors in the numbers or code themselves are 3 of the Major findings and 32 of the 143 Moderate ones.</p>
+<p>The audits went looking for overstatement, and that is mostly what they found. Of the 387 errors that point one way, 352 make a result look stronger than it is and 35 make it look weaker. That gap describes what the audits found, not the true balance of errors in these papers. The audit was built to look for claims that go too far, and it probably misses more of the errors that make a result look too weak. Papers are also written to make a case, so wording errors probably lean that way too.</p>
+<p>In all, the audits counted 1,172 errors, about 40 per paper, 960 of them Minor. These are the errors the audits found and confirmed, not a census: no one has measured how many they missed. The totals grow with the number of papers audited, so the per-paper figures are the better summary. This site has no comparable audit of other researchers' papers to set either against.</p>
+<h2>The 29 papers</h2>
+<h3>The Symbolic Politics of Housing (2026)</h3>
+<p>Broockman, Elmendorf, Kalla. American Political Science Review, 2026. doi:10.1017/S0003055426102019. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: affect toward developers and investors who build housing, government actors who approve it, and residents who move into it explain anti-development preferences when policies make these groups salient</p>
+<p>Not settled by the data: the evidence is consistent with it but does not establish it.</p>
+<p>Errors found: 0 Critical, 2 Major, 3 Moderate, 19 Minor.</p>
+<p>The central conclusion, that affect toward developers, government actors and residents explains anti-development preferences, is not settled by the data: the evidence is consistent with it but does not confirm it. The salience experiments randomize only salience, so they show moderation by a measured attitude, not a causal effect of affect. The abstract's claim that the videos affect support for permitting reform is not established: the pooled effect is about zero, and the one positive effect appears in only one question order. Several registered tests went unreported. Every Lucid salience estimate reproduces exactly, and the video effects on affect and on support for developers hold.</p>
+<p><a href="#paper-broockman2026-symbolic-housing">Full audit of this paper</a></p>
+<h3>How Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development (2026)</h3>
+<p>Broockman, Elmendorf, Kalla. American Political Science Review, 2026. doi:10.1017/S0003055426102226. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 2 Major, 8 Moderate, 29 Minor.</p>
+<p>The paper's central conclusion, that sociotropic aesthetic judgments drive opposition to dense housing development, holds in a narrower form. The abstract states two things as established that the designs do not identify: that people choose dense neighborhoods because of a taste for density, which makes homeowners there more supportive, and that distaste for tall buildings causally affects support. Several comparisons in the introduction go beyond the evidence: that voters respond more to density than to proximity, that other opposition videos had smaller effects, and that the office comparison makes housing-specific explanations likely insufficient. The statement that every test was pre-registered unless noted does not hold throughout. Every printed table value reproduces exactly from the public data, and the effects of building design, neighborhood context and the aesthetic video hold.</p>
+<p><a href="#paper-broockman2026-sociotropic-aesthetics">Full audit of this paper</a></p>
+<h3>A Framework to Assess the Persuasion Risks Large Language Model Chatbots Pose to Democratic Societies (2026)</h3>
+<p>Chen, Kalla, Le, Nakamura-Sakai, Sekhon, Wang. Journal of Experimental Political Science, 2026. doi:10.1017/xps.2026.10032. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: While LLMs do not yet offer substantially greater potential for large-scale persuasion</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 4 Major, 7 Moderate, 63 Minor.</p>
+<p>The paper's hedged central conclusion, that LLM chatbots do not yet offer substantially greater potential for large-scale persuasion, holds under each set of the paper's assumptions. The most serious problem is the headline cost comparison of $48-$75 per voter versus $100 for traditional methods: it holds only when every input is set at its most LLM-favourable value, and it reverses under the experts' median deflator or Google's listed ad prices. Chatbot-human parity holds only in a weaker form, the paper's own projections do not establish that traditional methods scale more effectively, and the 'votes' in the cost figures are shifts in policy agreement.</p>
+<p><a href="#paper-chen2026-llm-persuasion">Full audit of this paper</a></p>
+<h3>Issues, Endorsements, and Vote Choice: A Panel Study of Congressional Primary and General Elections (2026)</h3>
+<p>Colao, Broockman, Huber, Kalla. American Journal of Political Science, 2026. doi:10.1111/ajps.70094. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Both primary and general election voters are ∼14 percentage points more (less) likely to vote for a candidate after learning they (dis)agree with them on an issue.</p>
+<p>Not settled by the data: the evidence is consistent with it but does not establish it.</p>
+<p>Errors found: 0 Critical, 4 Major, 5 Moderate, 58 Minor.</p>
+<p>The paper's central conclusion, that primary and general election voters are about 14 percentage points more (less) likely to vote for a candidate after learning they agree (disagree) on an issue, is not settled by its data. Voters in both elections did shift about 13 to 14 points toward a candidate who agreed with them on an issue they learned about, relative to one who did not, but the design shows an association, not the causal effect the text states. At least five departures from the pre-registration are described but not identified as departures, and its main analysis detects issue and endorsement voting in general elections but not in primaries. That primary voters choose the closest candidate less often because they learn less is not established. In the paper's own specification, issue voting stays positive and significant in both elections under every correction measured.</p>
+<p><a href="#paper-colao2026-endorsements">Full audit of this paper</a></p>
+<h3>Consuming Cross-Cutting Media Causes Learning and Moderates Attitudes: A Field Experiment with Fox News Viewers (2025)</h3>
+<p>Broockman, Kalla. Journal of Politics, 2025. doi:10.1086/730725. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Consuming Cross-Cutting Media Causes Learning and Moderates Attitudes</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 3 Major, 7 Moderate, 29 Minor.</p>
+<p>The paper's central conclusion, that watching CNN caused learning and moderated attitudes among Fox News viewers, holds only in narrower form: learning and moderated attitudes survive at the quiz and midline waves. No printed main-text point estimate is shown wrong. The most serious problems: a pop quiz given only to the treated group asked about some of the political and COVID-19 content later measured as learning; the reported decrease in knowledge of Fox-covered information is not established; and the analysis is presented as pre-registered while departing from the midline pre-analysis plan without disclosure. The TV viewership data also do not detect the Fox decrease and later return the paper cites them for.</p>
+<p><a href="#paper-broockman2025-fox-news">Full audit of this paper</a></p>
+<h3>Selective Exposure and Echo Chambers in Partisan Television Consumption: Evidence from Linked Viewership, Administrative, and Survey Data (2025)</h3>
+<p>Broockman, Kalla. American Journal of Political Science, 2025. doi:10.1111/ajps.12886. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: one in seven "Americans" watch 8+ h/month; aligned viewers largely watch one channel and "remain loyal"</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 12 Moderate, 97 Minor.</p>
+<p>The paper's central conclusion holds: the estimate that about one in seven Americans watch 8 or more hours a month of partisan TV reproduces, and aligned viewers' one-channel habits and loyalty to one side hold. The most serious problem is the introduction's claim that outpartisans who watch a nonaligned channel 'almost always' watch only it; the paper's own crosstabs show 41-71% of them watch under 1 hour a month of their own side. The 'over half' audience-composition claim holds on one measure in one source (a Minor error). Claims about national-news viewing, viewing that 'rarely fluctuates' and close agreement across data sources overstate the evidence.</p>
+<p><a href="#paper-broockman2025-selective-exposure">Full audit of this paper</a></p>
+<h3>Targeted Abortion Frames Do Not Mobilize Political Action-Taking (2025)</h3>
+<p>Hernandez, Ottone, Kalla. American Politics Research, 2025. doi:10.1177/1532673X251324137. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Targeted Abortion Frames Do Not Mobilize Political Action-Taking</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 4 Major, 4 Moderate, 31 Minor.</p>
+<p>The paper's central conclusion holds in a narrower form: in the two survey experiments, targeted abortion frames were no more effective than standard frames at raising stated willingness to take action. The field experiment's ads were delivered to people Facebook predicted would sign up, which the paper does not say, so its results cannot be read as effects of the messages alone, and the abstract and conclusion cite that experiment for 'no more effective' although its only targeted ad drew more clicks. The survey outcomes are stated likelihoods of acting, not actual action, and the field experiment's 58 volunteer sign-ups cannot rule out sizable effects on taking action. The claims of 'no less effective', 'no backlash' and 'without alienating core supporters' are contradicted or not established by the paper's own estimates.</p>
+<p><a href="#paper-hernandez2025-abortion-frames">Full audit of this paper</a></p>
+<h3>Listen for a Change? A Longitudinal Field Experiment on Listening's Potential to Enhance Persuasion (2025)</h3>
+<p>Santoro, Broockman, Kalla, Porat. PNAS, 2025. doi:10.1073/pnas.2421982122. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Listening "did not enhance persuasion"</p>
+<p>Not settled by the data: the evidence is consistent with it but does not establish it.</p>
+<p>Errors found: 0 Critical, 1 Major, 4 Moderate, 29 Minor.</p>
+<p>The audit finds that the paper's central conclusion, that listening "did not enhance persuasion," is not settled by the data. No statistically detectable enhancement appears at either survey wave, and equivalence is established at five weeks. Immediately after the conversation, however, the estimates cannot rule out enhancements up to about half the narrative's own effect, and the "well-powered" description overstates the precision of the preregistered comparison. The abstract's statement that listening increased processing holds for listening on its own, though not detectably for listening added to a persuasive appeal, which is how the abstract reads in context (a Minor error). The narrative's own persuasive effects, including at five weeks, hold.</p>
+<p><a href="#paper-santoro2025-listening">Full audit of this paper</a></p>
+<h3>Candidate Ideology and Vote Choice in the 2020 US Presidential Election (2024)</h3>
+<p>Broockman, Kalla. American Politics Research, 2024. doi:10.1177/1532673X231220652. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: moderate Democrats "receive more support against Trump than do more extreme candidates"</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 4 Major, 4 Moderate, 14 Minor.</p>
+<p>The audit found that the paper's central conclusion holds: moderate Democrats received more support against Trump than more extreme candidates, though the difference is significant in the Nationscape data only. The most serious problem is that the turnout-adjusted results in Figs. 5 and 6 drop all undecided respondents, while the text says only stated non-voters were dropped; without that step, the conclusion that Sanders performs worse under turnout weights is not established. The abstract ranks Sanders behind the moderates, but the paper's own estimates put him level with them or slightly ahead. The abstract's claim that attacks "did not change these results" was never tested. The 11-point figure behind the abstract’s "implausibly large increase in intended turnout" is the gain in Democratic vote share; the decline in undecided or non-voting answers is about 9 points.</p>
+<p><a href="#paper-broockman2024-candidate-ideology">Full audit of this paper</a></p>
+<h3>Political Practitioners Poorly Predict Which Messages Persuade the Public (2024)</h3>
+<p>Broockman, Kalla, Caballero, Easton. PNAS, 2024. doi:10.1073/pnas.2400076121. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Political practitioners poorly predict which messages persuade the public</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 6 Moderate, 26 Minor.</p>
+<p>The audit found that the paper's central conclusion holds: political practitioners predicted poorly which messages persuade the public, and the abstract's four main claims hold, several more strongly once repaired. The most serious problem is that the statement that the findings "do not depend on the accuracy" of the experimental estimates is not established, because the bounding exercise behind it limits only individual practitioners' forecasts. Other problems: the main accuracy metric's description, a conversion applied without disclosure only to practitioner predictions, the Significance statement that practitioners did "no better" than laypeople, which the paper's own results contradict, the Fig. 3 expert rows and subgroup intervals, the "superforecaster" statement, and undisclosed departures from the pre-registered plans.</p>
+<p><a href="#paper-broockman2024-practitioners">Full audit of this paper</a></p>
+<h3>Shared Demographic Characteristics Do Not Reliably Facilitate Persuasion in Interpersonal Conversations: Evidence from Eight Experiments (2024)</h3>
+<p>Broockman, Kalla, Ottone, Santoro, Weiss. British Journal of Political Science, 2024. doi:10.1017/S0007123424000279. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Shared Demographic Characteristics Do Not Reliably Facilitate Persuasion in Interpersonal Conversations</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 3 Major, 2 Moderate, 19 Minor.</p>
+<p>The paper's central conclusion holds in a narrower form. No estimate of the effect of shared demographics is statistically significant, and for race and gender in the six door-to-door canvassing studies the intervals exclude effects of 0.10 standard deviations, with one borderline case for gender. The claims of no meaningful effect for shared age, for combinations of characteristics and in the two video-call studies go beyond the evidence, because those estimates are too imprecise, and the power simulation omits sampling error. Counted once per record, the door-opening data show race-matched canvassers had doors opened more often, which removes the paper's evidence of no selection at the door for race. The paper's statement that the race and gender intervals in the canvassing studies also exclude increases of about 0.05-0.06 standard deviations does not hold: with the correct reference distribution, consistent coding and comparisons within voter groups, the interval tops are about 0.08 for race and 0.08-0.10 for gender, so effects of about half the 0.10 benchmark are not ruled out.</p>
+<p><a href="#paper-broockman2024-shared-demographics">Full audit of this paper</a></p>
+<h3>When and Why Are Campaigns' Persuasive Effects Small? Evidence from the 2020 US Presidential Election (2023)</h3>
+<p>Broockman, Kalla. American Journal of Political Science, 2023. doi:10.1111/ajps.12724. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: voters are more persuadable with information about candidates they know less about</p>
+<p>Not settled by the data: the evidence is consistent with it but does not establish it.</p>
+<p>Errors found: 0 Critical, 4 Major, 1 Moderate, 19 Minor.</p>
+<p>The audit found that the paper's central conclusion, that voters are more persuadable with information about candidates they know less about, is not settled by the data. The Biden-versus-Trump comparison behind it is stated more generally and firmly than its tests support, and the design does not isolate prior knowledge. The claim that more specific messages persuade more holds on vote choice only in the experiment that was not pre-registered. The claim that no anti-Trump message matched the Biden messages goes beyond what the paper's test can rule out. The paper never tests whether the shift went to Biden or came largely from Republicans. No headline estimate changes sign. The paper also says it shows the information about Trump was often new to respondents, but the study never measured whether they already knew it; the information did shift views of Trump's performance in the area each statement concerned.</p>
+<p><a href="#paper-broockman2023-campaign-effects">Full audit of this paper</a></p>
+<h3>Does Affective Polarization Undermine Democratic Norms or Accountability? Maybe Not (2023)</h3>
+<p>Broockman, Kalla, Westwood. American Journal of Political Science, 2023. doi:10.1111/ajps.12719. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: no evidence that these changes influence many political outcomes, only general questions about interpersonal attitudes</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 6 Moderate, 45 Minor.</p>
+<p>The audit found that the paper's central conclusion holds: the experiments provide "no evidence that these changes influence many political outcomes". The trust-game null results hold, and no political estimate survives an adjustment for multiple testing. The most serious problem is that the introduction and discussion describe the null results as robust across ways of manipulating affective polarization, but the alternative manipulations were tested in only one of the five political areas. Several summaries also overstate the record: the paper counts 3 significant political results where 8 of 75 pass a two-sided test, its claim about statistical power holds only in aggregate, and one accountability result's direction is stated backwards.</p>
+<p><a href="#paper-broockman2023-affective-polarization">Full audit of this paper</a></p>
+<h3>Which Narrative Strategies Durably Reduce Prejudice? Evidence from Field and Survey Experiments Supporting the Efficacy of Perspective-Getting (2023)</h3>
+<p>Kalla, Broockman. American Journal of Political Science, 2023. doi:10.1111/ajps.12657. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Evidence from Field and Survey Experiments Supporting the Efficacy of Perspective-Getting</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 5 Major, 4 Moderate, 30 Minor.</p>
+<p>The audit finds that the paper's central conclusion, that field and survey experiments support the efficacy of perspective-getting, holds in a narrower form. The abstract's claims that perspective-getting-only conversations "durably" reduce exclusionary attitudes and that omitting the other prompts "does not diminish effects" rest on one imprecise Study 2 comparison in which contact rates differ by arm. The meta-analysis cannot compare perspective-getting with its absence. The within-subject evidence largely compares conversations with non-conversations. In the survey experiment, perspective-getting is not shown to be more reliable than analogic perspective-taking. Study 1's durable effects and the positive Study 2 effects relative to placebo hold.</p>
+<p><a href="#paper-kalla2023-narrative-strategies">Full audit of this paper</a></p>
+<h3>'Outside Lobbying' Over the Airwaves: A Randomized Field Experiment on Televised Issue Ads (2022)</h3>
+<p>Kalla, Broockman. American Political Science Review, 2022. doi:10.1017/S0003055421001349. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: issue ads can affect public opinion but ... not every ad persuades and ... persuasive effects decay</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 5 Moderate, 27 Minor.</p>
+<p>The paper's central conclusion, that issue ads can affect public opinion but not every ad persuades and persuasive effects decay, holds. The LGBTQ ad's effect while it aired and its decay within a day hold, supported by a pre-registered test the paper does not report, as do the recall and knowledge effects. The most serious problem is the abstract's sorting of the four ads: no test compares the LGBTQ ad with one pairing of immigration ads, and pooled over timing their estimates are nearly the same (0.012 vs 0.013). Other problems affect secondary statements about the policy index, the exposure-based estimates, differences by party, recall persistence and the advertising dose.</p>
+<p><a href="#paper-kalla2022-outside-lobbying">Full audit of this paper</a></p>
+<h3>Voter Outreach Campaigns Can Reduce Affective Polarization among Implementing Political Activists: Evidence from Inside Three Campaigns (2022)</h3>
+<p>Kalla, Broockman. American Political Science Review, 2022. doi:10.1017/S0003055422000132. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Voter Outreach Campaigns Can Reduce Affective Polarization among Implementing Political Activists</p>
+<p>Not settled by the data: the evidence is consistent with it but does not establish it.</p>
+<p>Errors found: 0 Critical, 2 Major, 3 Moderate, 33 Minor.</p>
+<p>The audit finds that the paper's central conclusion, that voter outreach campaigns can reduce affective polarization among implementing activists, is not settled by the data: the evidence is consistent with it but too uncertain to confirm it. The abstract presents the result under "In preregistered studies," but the headline estimates come from a pooled analysis that was not preregistered, and no single study shows a significant decline. The causal reading rests on an untestable assumption the paper calls "very likely to hold." The "over a decade" benchmark uses a rate the cited source does not report. The pooled estimates reproduce exactly and keep their sign and significance.</p>
+<p><a href="#paper-kalla2022-voter-outreach">Full audit of this paper</a></p>
+<h3>Personalizing Moral Reframing in Interpersonal Conversation: A Field Experiment (2022)</h3>
+<p>Kalla, Levine, Broockman. Journal of Politics, 2022. doi:10.1086/716944. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: these conversations had large effects on interest in taking action</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 2 Moderate, 30 Minor.</p>
+<p>The paper's central conclusion, that these conversations had large effects on interest in taking action, holds as an effect of the canvass as delivered (0.19 SD at one week, p &lt; .001). The most serious problem is that the paper's attribution of its effects to personalized moral reframing is not established. The earlier study it contrasts with measured no action outcome, the treatment also included an on-the-spot request to call a senator, and the reweighting cannot rule out sample differences. The paper also does not report the pre-registered plan's primary outcome. Every computed number reproduces from the deposited files.</p>
+<p><a href="#paper-kalla2022-moral-reframing">Full audit of this paper</a></p>
+<h3>Can the Political Ambition of Young Women Be Increased? Evidence from U.S. High School Students (2022)</h3>
+<p>Kalla, Porter. Quarterly Journal of Political Science, 2022. doi:10.1561/100.00020106. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: successfully increased the political ambition of its female participants</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 7 Moderate, 44 Minor.</p>
+<p>The audit finds that the paper's central conclusion, that the L'Taken program increased the political ambition of its female participants, holds in a narrower form. The most serious problem is that the paper's main estimator weights some treated responses negatively, because cohorts started the program at different dates. Under an alternative estimator, the overall efficacy and binary run-for-office effects are no longer distinguishable from zero. The p-values for gender differences use a faulty formula, and no parallel-trends test is reported. Similar effects for men and women and durable career effects are not established. The female ambition effect stays positive under every repair the audit measured.</p>
+<p><a href="#paper-kalla2022-political-ambition">Full audit of this paper</a></p>
+<h3>The Negative Consequences of Informing Voters about Deepfakes: Evidence from Two Survey Experiments (2022)</h3>
+<p>Ternovski, Kalla, Aronow. Journal of Online Trust and Safety, 2022. doi:10.54501/jots.v1i2.28. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: The Negative Consequences of Informing Voters about Deepfakes</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 3 Moderate, 49 Minor.</p>
+<p>The audit finds that the paper's central conclusion, that informing voters about deepfakes has negative consequences, holds. The headline disbelief results reproduce exactly and keep their sign and significance under the paper's attrition bounds. The most serious problem is the closing claim that such information "erodes trust": the pre-registered primary measures of trust in political video show no detectable change, and the main text does not report them. The paper also calls the effects "large" while its footnotes call them small to medium. Its ethics statement says there was "no deception," although Study 1 presented a fictional politician as a candidate in an upcoming election (a Minor error).</p>
+<p><a href="#paper-ternovski2022-deepfakes">Full audit of this paper</a></p>
+<h3>Broad Cross-National Public Support for Accelerated COVID-19 Vaccine Trial Designs (2021)</h3>
+<p>Broockman, Kalla, Guerrero, Budolfson, Eyal, Jewell, Magalhaes, Sekhon. Vaccine, 2021. doi:10.1016/j.vaccine.2020.11.072. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Broad cross-national public support for accelerated COVID-19 vaccine trial designs</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 2 Major, 5 Moderate, 29 Minor.</p>
+<p>The audit found that the paper's central conclusion holds in narrower form. The headline majorities preferring challenge trials (75%) and integrated trials (63%) reproduce exactly and stand within the sample. Two abstract statements hold for the challenge trial but not for the integrated trial. Respondents rated the integrated trial clearly less ethical than the standard trial, not "similarly ethical", and support for it was not consistent across every geography: Singapore and Hong Kong showed no majority. The paper's claim that sampling bias is "very unlikely" to explain the results is not established, especially for the integrated trial.</p>
+<p><a href="#paper-broockman2021-covid-trials">Full audit of this paper</a></p>
+<h3>Correcting Bias in Perceptions of Public Opinion Among American Elected Officials: Results from Two Field Experiments (2021)</h3>
+<p>Kalla, Porter. British Journal of Political Science, 2021. doi:10.1017/S0007123419000711. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: legislators who accessed constituent opinion data were no more accurate at perceiving their constituents’ opinions</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 4 Moderate, 16 Minor.</p>
+<p>The paper's central conclusion, that legislators who accessed constituent polling were no more accurate about their constituents' views, holds as a finding of no detectable effect among the 43 analysed respondents. The most serious problem is that the introduction and Discussion present disinterest, resistance and immunity as findings, when the design measures only logins and survey answers. Claims about election proximity, both parties and unchanged attitudes are also not established as stated. Figure 2's left panel plots half the district-versus-control contrast; correctly scaled, the state-issue intervals include the 7-point effect the study says it was powered to detect. No headline estimate changes sign or significance.</p>
+<p><a href="#paper-kalla2021-correcting-bias">Full audit of this paper</a></p>
+<h3>Reducing Exclusionary Attitudes through Interpersonal Conversation: Evidence from Three Field Experiments (2020)</h3>
+<p>Kalla, Broockman. American Political Science Review, 2020. doi:10.1017/S0003055419000923. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Reducing Exclusionary Attitudes through Interpersonal Conversation</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 2 Major, 6 Moderate, 22 Minor.</p>
+<p>The paper's central conclusion, that interpersonal conversations reduced exclusionary attitudes, holds. The headline effect estimates reproduce exactly and stay significant at the 0.05 level. The paper's account of why the conversations work is mostly not settled by the data. The intervals do not support the abstract's statement that arguments alone had no effects. Arguments alone moved an unreported pre-registered policy item as much as the full conversations did, the shorter scripts removed more than the narrative exchange, and Experiments 2-3 cannot test that contrast. The pre-registered contact-rate tests behind the placebo design are unreported and fail for one Experiment 2 arm and for Experiment 3.</p>
+<p><a href="#paper-kalla2020-exclusionary-attitudes">Full audit of this paper</a></p>
+<h3>The Minimal Persuasive Effects of Campaign Contact in General Elections: Evidence from 49 Field Experiments (2018)</h3>
+<p>Kalla, Broockman. American Political Science Review, 2018. doi:10.1017/S0003055417000363. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: The Minimal Persuasive Effects of Campaign Contact in General Elections</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 4 Major, 7 Moderate, 18 Minor.</p>
+<p>The paper's central conclusion, that campaign contact has minimal persuasive effects in general elections, holds. The null for general elections close to election day holds under every repair the audit computed except one variant. Most other headline claims hold only in weaker form or are not settled by the data. The abstract's "tenfold" gain in evidence rests on a literature base that leaves out, without disclosure, studies the paper counts as included. The support for persuasion in ballot measures and primaries is weaker than printed, decay of early persuasion is mostly not established study by study, and the deposited data do not support the paper's account of a North Carolina experiment that identified persuadable voters.</p>
+<p><a href="#paper-kalla2018-minimal-effects">Full audit of this paper</a></p>
+<h3>Are You My Mentor? A Field Experiment on Gender, Ethnicity, and Political Self-Starters (2018)</h3>
+<p>Kalla, Rosenbluth, Teele. Journal of Politics, 2018. doi:10.1086/693984. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: emails sent by female students were more likely to receive a response than those sent by male students</p>
+<p>Not settled by the data: the evidence is consistent with it but does not establish it.</p>
+<p>Errors found: 0 Critical, 6 Major, 4 Moderate, 23 Minor.</p>
+<p>Joshua Kalla set one of these ratings himself (C201): both AI raters rated it Critical, and he counts it as Major.</p>
+<p>The paper's central conclusion, that emails from female students were more likely to receive a reply than emails from male students, is not settled by the data: the evidence is consistent with it but too uncertain to confirm it (p = .15). A second registered email that the paper does not report points the same way (+3.0 points, p = .008). The abstract's claim that Hispanic-surname senders were less likely to receive a quality response is not supported: it came from a data error that counted unanswered coding questions as zeros. The abstract also states its other sender-gender findings more strongly than the paper's own tests support, including a concentration of the advantage among male officials (untested; p = .32) and the absence of partisan differences. The conclusion that women self-starters were not disadvantaged holds.</p>
+<p><a href="#paper-kalla2018-mentor">Full audit of this paper</a></p>
+<h3>The Ties that Double Bind: Social Roles and Women's Underrepresentation in Politics (2018)</h3>
+<p>Teele, Kalla, Rosenbluth. American Political Science Review, 2018. doi:10.1017/S0003055418000217. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: elites and voters prefer candidates with traditional household profiles such as being married and having children, resulting in a double bind for many women</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 2 Major, 5 Moderate, 42 Minor.</p>
+<p>The audit finds that the paper's central conclusion, that elites and voters prefer candidates with traditional household profiles, resulting in a double bind for many women, holds. The abstract's statement that men and women with identical profiles are evaluated similarly is not established by the reported tests. The conclusion's claim that women face a serious disadvantage is also not established, and the paper's own estimates, weighted by the family profiles it reports, put women ahead. A Figure 2 panel plots the wrong model, and a coding error undercounts officeholders' children. The findings of no outright discrimination and of a preference for female candidates hold.</p>
+<p><a href="#paper-teele2018-double-bind">Full audit of this paper</a></p>
+<h3>The Design of Field Experiments With Survey Outcomes: A Framework for Selecting More Efficient, Robust, and Ethical Designs (2017)</h3>
+<p>Broockman, Kalla, Sekhon. Political Analysis, 2017. doi:10.1017/pan.2017.27. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: four "currently uncommon" practices relax these constraints "when at least two are used in combination"</p>
+<p>Holds in narrower form (a smaller size, a narrower scope, or lower but still conventional certainty) after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 2 Major, 6 Moderate, 19 Minor.</p>
+<p>The audit found that the paper's central conclusion holds in narrower form, and several headline magnitudes move. The most serious problem is that contact rates in the canvassing study differed by arm, which the paper's own pre-registered test shows and the paper does not report. The abstract's claim that online respondents compare favorably to phone respondents holds on voter-file measures but not on education, and is reported without uncertainty. The cost comparisons between designs with and without a placebo assume, without saying so, that survey response is unrelated to contact. A check run after the report found that the main result, that combining the practices cuts costs sharply and the all-four design is cheapest, survives associations between contact and survey response far stronger than any available estimate suggests, though the exact "98%" and "over $1,000,000" figures are sensitive to them.</p>
+<p><a href="#paper-broockman2017-field-design">Full audit of this paper</a></p>
+<h3>Durably Reducing Transphobia: A Field Experiment on Door-to-Door Canvassing (2016)</h3>
+<p>Broockman, Kalla. Science, 2016. doi:10.1126/science.aad9713. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Durably reducing transphobia</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 4 Major, 3 Moderate, 18 Minor.</p>
+<p>The audit found that the paper's central conclusion holds: the conversations reduced transphobia, and the tolerance effect stays positive and significant at all four survey waves under every repair of the covariate-adjusted analysis the audit computed, except the registered design-based test at 3 weeks and the worst-case dropout bounds at 3 months. Four claims are not established as printed. The abstract's comparison with the 1998-2012 decline in homophobia was never tested and holds at only two of four waves. The 3-month and "durable" results on the nondiscrimination law rest on an assumption about survey dropout that the supplement states but does not test against the treatment group's lower 3-month response rate. The abstract's claim that the law effect survived counterarguments omits that it appeared only on a reworded item and is significant after the ad only one-sided. The attribution to perspective-taking is not established, because the conversation bundled several elements. Printed effect sizes run about a third above the effect among all voters at the door.</p>
+<p><a href="#paper-broockman2016-transphobia">Full audit of this paper</a></p>
+<h3>Campaign Contributions Facilitate Access to Congressional Officials: A Randomized Field Experiment (2016)</h3>
+<p>Kalla, Broockman. American Journal of Political Science, 2016. doi:10.1111/ajps.12180. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: Campaign Contributions Facilitate Access to Congressional Officials</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 0 Major, 2 Moderate, 20 Minor.</p>
+<p>The paper's central conclusion, that campaign contributions facilitate access to congressional officials, holds under its framing that contributions, once made known, raised access. The senior-staff differences (chief of staff or above, 12.5% vs 2.4%, p = .006; legislative director or above, 18.8% vs 5.5%, p = .005) survive every repair the audit rated. Table 1's frequencies and both figures reproduce exactly from the public data. Its p-values match exact randomization values, though the deposited script returns different values for three. One Results sentence reports no-meeting shares as any-meeting shares, which reverses that comparison. The attribution of the effect to donor information alone, or to the contributions themselves, is not established.</p>
+<p><a href="#paper-kalla2016-contributions">Full audit of this paper</a></p>
+<h3>Editorial Bias in Crowd-Sourced Political Information (2015)</h3>
+<p>Kalla, Aronow. PLOS ONE, 2015. doi:10.1371/journal.pone.0136327. Audited by AI; Joshua Kalla ran the audit alone.</p>
+<p>Central conclusion: we uncover substantial evidence of an editorial bias toward positivity on Wikipedia</p>
+<p>Holds after every Major and Moderate error is corrected.</p>
+<p>Errors found: 0 Critical, 1 Major, 8 Moderate, 62 Minor.</p>
+<p>The paper's central conclusion, an editorial bias toward positivity on current U.S. senators' Wikipedia pages, holds. Negative facts were removed faster than positive ones, and the effect survives the pre-registered clustering and censoring rule and randomization inference. The most serious problem concerns the abstract's last sentence. Its claim that the bias favors the politically active, with claims that it is limited to active politicians and not systemic, rests on a non-significant result for retired and deceased senators with no test of the difference, and that test, when run, does not separate the groups.</p>
+<p><a href="#paper-kalla2015-wikipedia">Full audit of this paper</a></p>
+</div></main>
   <footer>
     <span>Audits run <span id="range"></span>; site data built <span id="built"></span>.</span>
     <span>This project is Joshua Kalla's alone. His coauthors had no part in it, and nothing here speaks for them.</span>
