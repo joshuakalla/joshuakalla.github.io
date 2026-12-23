@@ -1,8 +1,10 @@
-<script async src="https://www.googletagmanager.com/gtag/js?id={{site.analytics.google.tracking_id}}"></script>
+{% comment %}No analytics cookies for visitors in the EEA, UK and Switzerland; no advertising storage anywhere. Keep // comments out of this script: the site's HTML is compressed onto one line.{% endcomment %}<script async src="https://www.googletagmanager.com/gtag/js?id={{site.analytics.google.tracking_id}}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  gtag('consent', 'default', { analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
   gtag('js', new Date());
 
-  gtag('config', '{{site.analytics.google.tracking_id}}');
+  gtag('config', '{{site.analytics.google.tracking_id}}', { allow_google_signals: false, allow_ad_personalization_signals: false });
 </script>

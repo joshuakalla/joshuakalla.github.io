@@ -203,6 +203,21 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--rule);
 .mail { font: inherit; color: inherit; background: none; border: 1px solid currentColor; border-radius: 4px; padding: 1px 8px; cursor: pointer }
 @media (prefers-reduced-motion: no-preference) { .view { animation: fade .25s ease-out } @keyframes fade { from { opacity: .4 } to { opacity: 1 } } }
 </style>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+const GA_ON = /(^|\.)joshuakalla\.com$/.test(location.hostname);
+gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+gtag('consent', 'default', { analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+gtag('js', new Date());
+gtag('config', 'G-DR550D78C6', { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
+if (GA_ON) { const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DR550D78C6'; document.head.appendChild(s); }
+let GA_LAST = '';
+function countPage() {
+  const h = (location.hash.replace(/^#/, '') || 'overview').split('--')[0]; if (!GA_ON || h === GA_LAST) return; GA_LAST = h;
+  gtag('event', 'page_view', { page_location: 'https://joshuakalla.com/audits/' + (h === 'overview' ? '' : h), page_title: 'Audits: ' + h });
+}
+</script>
 </head><body>
 
 <div class="aibar" role="note"><div class="in"><b>AI-generated</b><span>This site is predominantly written by AI. The audits, their findings and ratings, and nearly all text here were produced by two AI systems, Anthropic's Claude and OpenAI's Codex, run by Joshua Kalla on his own papers. AI output can be wrong. <a href="#about">How it was made</a></span></div></div>
@@ -916,11 +931,13 @@ function about() {
     <section class="section prose">
       <h2>If you think a finding is wrong</h2>
       <p>Email Joshua Kalla: <button type="button" class="mail" onclick="this.outerHTML = MAIL()">show email address</button>. He will have it re-checked and post the result on that paper's page.</p>
+      <p class="note">This site uses Google Analytics to count visits.</p>
     </section>
   </div>`;
 }
 
 function route() {
+  try { if (typeof countPage === 'function') countPage(); } catch (e) {}
   const [h, fid] = (location.hash.replace(/^#/, '') || 'overview').split('--');
   const p = h.startsWith('paper-') && PAPERS.find(x => x.slug === h.slice(6));
   const page = p ? 'papers' : (['overview', 'papers', 'methods', 'about'].includes(h) ? h : 'overview');
